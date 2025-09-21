@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+      --background: 0 0% 100%;
+      --foreground: 240 5% 10%;
+      /* dark neutral gray, not pure black */
+      --card: 0 0% 100%;
+      --card-foreground: 240 5% 10%;
+      --popover: 0 0% 100%;
+      --popover-foreground: 240 5% 10%;
+  
+      --primary: 180 100% 40%;
+      /* slightly deeper teal for better contrast */
+      --primary-foreground: 0 0% 98%;
+  
+      --secondary: 240 4.8% 93%;
+      --secondary-foreground: 240 5.9% 15%;
+  
+      --muted: 240 4.8% 93%;
+      --muted-foreground: 240 5% 30%;
+      /* darker gray for readability */
+  
+      --accent: 240 4.8% 93%;
+      --accent-foreground: 240 5.9% 15%;
+  
+      --destructive: 0 84.2% 55%;
+      --destructive-foreground: 0 0% 98%;
+  
+      --border: 240 5.9% 85%;
+      --input: 240 5.9% 85%;
+      --ring: 180 100% 40%;
+  
+      --radius: 0.5rem;
+    }
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 180 100% 50%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 180 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-bg {
+  background: linear-gradient(270deg, #ff6ec4, #7873f5, #42e695);
+  background-size: 600% 600%;
+  animation: gradientBG 15s ease infinite;
+}
