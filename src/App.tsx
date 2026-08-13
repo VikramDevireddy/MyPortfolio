@@ -20,12 +20,12 @@ function App() {
 
         <CustomCursor />
         <Hero />
-        <BackToTopButton/>
+        <BackToTopButton />
         <About />
-        <Education/>
-        <Skills />
+        <Education />
         <Projects />
         <Experience />
+        <Skills />
         <Contact />
         <Footer />
 

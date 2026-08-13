@@ -3,7 +3,7 @@
 import { useRef } from "react"
 import { motion, useInView } from "framer-motion"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./ui/card"
-import { Github, Linkedin, Mail, MapPin, Phone,Instagram } from "lucide-react"
+import { Github, Linkedin, Mail, MapPin, Phone, Instagram } from "lucide-react"
 import { FaWhatsapp } from "react-icons/fa"
 
 export default function Contact() {
@@ -59,7 +59,7 @@ export default function Contact() {
           className="grid md:grid-cols-1 gap-8 max-w-2xl mx-auto"
         >
           <motion.div variants={itemVariants}>
-            <Card className="h-full border border-border bg-card">
+            <Card className="h-full border border-border/40 bg-background/50 backdrop-blur-sm hover:border-primary/50 transition-colors duration-500 shadow-xl">
               <CardHeader>
                 <CardTitle>Let’s Chat</CardTitle>
                 <CardDescription>Reach me through these channels</CardDescription>
@@ -101,7 +101,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Location</p>
-                    <p className="font-medium">Bhimavaram, Andhra Pradesh, India</p>
+                    <p className="font-medium">Tenali, Andhra Pradesh, India</p>
                   </div>
                 </div>
 
@@ -139,14 +139,14 @@ export default function Contact() {
                     >
                       <Instagram className="h-5 w-5" />
                     </a>
-                                  <a
-                href="https://wa.me/917569006873?text=Hey%20Vikram%2C%20just%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
-                target="_blank"
-                rel="noopener noreferrer"
-                 className="flex items-center justify-center h-10 w-10 rounded-full bg-background border border-border hover:bg-primary/10 hover:text-primary transition-colors"
-              >
-                <FaWhatsapp className="h-5 w-5" />
-              </a>
+                    <a
+                      href="https://wa.me/917569006873?text=Hey%20Vikram%2C%20just%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center h-10 w-10 rounded-full bg-background border border-border hover:bg-primary/10 hover:text-primary transition-colors"
+                    >
+                      <FaWhatsapp className="h-5 w-5" />
+                    </a>
                   </div>
                 </div>
               </CardContent>

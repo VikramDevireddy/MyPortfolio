@@ -64,14 +64,17 @@ export default function About() {
             </motion.div>
 
             <motion.p variants={itemVariants} className="text-lg text-muted-foreground mb-4">
-  Hi, I'm Vikram a Full-Stack Developer & AI Enthusiast who loves turning ideas into clean, modern, and intelligent applications.
-</motion.p>
+              Hi, I'm Vikram a Full-Stack Developer & AI Enthusiast who loves turning ideas into clean, modern, and intelligent applications.
+            </motion.p>
 
-<motion.p variants={itemVariants} className="text-lg text-muted-foreground mb-4">
-  I’ve built projects ranging from real-time collaboration platforms to AI-powered wellness apps, always blending tech, creativity, and user experience.
-</motion.p>
+            <motion.p variants={itemVariants} className="text-lg text-muted-foreground mb-4">
+              I've worked across web development, AI/ML, and computer vision, building projects ranging from real-time collaboration platforms to AI-powered applications. My AI Yoga Assistant won 3rd prize at a hackathon, and my work at NARL gave me hands-on exposure to ML and radar data.
 
-<motion.div variants={itemVariants}>
+              I'm also working as a Freelance Developer & Technical Trainer with WOW Light Signal, building digital experiences and helping students learn through hands-on AI workshops and projects.
+
+              I enjoy learning by building — experimenting with ideas, solving real problems, and continuously getting better at what I do</motion.p>
+
+            {/* <motion.div variants={itemVariants}>
   <h3 className="text-xl font-semibold mb-3">Highlights:</h3>
   <ul className="space-y-2 mb-6">
     <li className="flex items-start">
@@ -91,14 +94,14 @@ export default function About() {
       <span>Currently building an AI system to detect & remove harmful private content.</span>
     </li>
   </ul>
-</motion.div>
+</motion.div> */}
 
-<motion.div variants={itemVariants} className="mb-6">
-  <p className="text-lg text-muted-foreground">
-  When I’m not coding, you’ll find me reading self-help & finance books, snapping pics, hitting the outdoors for treks, and dancing my heart out at culturals!
-</p>
+            <motion.div variants={itemVariants} className="mb-6">
+              <p className="text-lg text-muted-foreground">
+                When I’m not coding, you’ll find me reading self-help & finance books, snapping pics, hitting the outdoors for treks, and dancing my heart out at culturals!
+              </p>
 
-</motion.div>
+            </motion.div>
 
 
             <motion.div variants={itemVariants}>

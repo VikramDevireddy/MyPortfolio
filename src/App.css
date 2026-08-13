@@ -4,36 +4,40 @@
 
 @layer base {
   :root {
-      --background: 0 0% 100%;
-      --foreground: 240 5% 10%;
-      /* dark neutral gray, not pure black */
+      /* Premium Architectural Light Mode */
+      /* Base paper texture: off-white with micro-warmth */
+      --background: 40 15% 98%;
+      /* Stark architectural ink: deep navy-slate */
+      --foreground: 220 25% 15%;
+      
+      /* Pure white elevation */
       --card: 0 0% 100%;
-      --card-foreground: 240 5% 10%;
+      --card-foreground: 220 25% 15%;
       --popover: 0 0% 100%;
-      --popover-foreground: 240 5% 10%;
+      --popover-foreground: 220 25% 15%;
   
-      --primary: 180 100% 40%;
-      /* slightly deeper teal for better contrast */
-      --primary-foreground: 0 0% 98%;
+      /* Deep saturated Cerulean/Cyan for structural highlights */
+      --primary: 190 90% 35%;
+      --primary-foreground: 0 0% 100%;
   
-      --secondary: 240 4.8% 93%;
-      --secondary-foreground: 240 5.9% 15%;
+      --secondary: 215 15% 95%;
+      --secondary-foreground: 220 25% 20%;
   
-      --muted: 240 4.8% 93%;
-      --muted-foreground: 240 5% 30%;
-      /* darker gray for readability */
+      --muted: 215 15% 95%;
+      --muted-foreground: 220 15% 45%; 
   
-      --accent: 240 4.8% 93%;
-      --accent-foreground: 240 5.9% 15%;
+      --accent: 215 15% 95%;
+      --accent-foreground: 220 25% 15%;
   
       --destructive: 0 84.2% 55%;
       --destructive-foreground: 0 0% 98%;
   
-      --border: 240 5.9% 85%;
-      --input: 240 5.9% 85%;
-      --ring: 180 100% 40%;
+      /* Crisp, cold structural drafting lines */
+      --border: 215 20% 88%;
+      --input: 215 20% 88%;
+      --ring: 190 90% 35%;
   
-      --radius: 0.5rem;
+      --radius: 0.75rem;
     }
   .dark {
     --background: 240 10% 3.9%;

@@ -89,7 +89,8 @@ export default function Projects() {
   ]
 
   return (
-    <section id="projects" className="py-20 md:py-32 bg-muted/30">
+    <section id="projects" className="py-20 md:py-32 bg-background border-y border-border/10 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/[0.02] via-transparent to-transparent pointer-events-none" />
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <motion.h2
@@ -115,41 +116,49 @@ export default function Projects() {
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="grid md:grid-cols-2 gap-8"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10"
         >
-          {projects.map((project, index) => (
-            <motion.div key={project.title} variants={itemVariants}>
-              <Card className="overflow-hidden border border-border bg-card h-full transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1">
-                <div className="relative h-48 overflow-hidden">
+          {projects.map((project) => (
+            <motion.div key={project.title} variants={itemVariants} className="h-full">
+              <Card className="flex flex-col overflow-hidden border border-border/40 bg-background/50 backdrop-blur-sm h-full transition-all duration-500 hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-2 hover:border-primary/50 group">
+                <div className="relative h-56 overflow-hidden border-b border-border/40">
+                  <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none" />
                   <img
                     src={project.image || "/placeholder.svg"}
                     alt={project.title}
-                    className="object-cover w-full h-full transition-transform duration-500 hover:scale-110"
+                    className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
                   />
                 </div>
-                <CardHeader>
-                  <CardTitle>{project.title}</CardTitle>
-                  <div className="flex flex-wrap gap-2 mt-2">
+                <CardHeader className="flex-none">
+                  <CardTitle className="text-xl group-hover:text-primary transition-colors tracking-tight">{project.title}</CardTitle>
+                  <div className="flex flex-wrap gap-1.5 mt-3">
                     {project.tags.map((tag) => (
-                      <Badge key={tag} variant="secondary" className="bg-primary/10 text-primary hover:bg-primary/20">
+                      <Badge key={tag} variant="secondary" className="bg-primary/5 text-primary hover:bg-primary/10 border-primary/10 font-semibold tracking-wide text-[10px] uppercase">
                         {tag}
                       </Badge>
                     ))}
                   </div>
                 </CardHeader>
-                <CardContent>
-                  <CardDescription className="text-muted-foreground text-sm">{project.description}</CardDescription>
+                <CardContent className="flex-1">
+                  <CardDescription className="text-muted-foreground/80 leading-relaxed text-sm">
+                    {project.description}
+                  </CardDescription>
                 </CardContent>
-                <CardFooter className="flex justify-between">
+                <CardFooter className="flex justify-start gap-4 pt-4 pb-6 mt-auto border-t border-border/20">
                   <Button
                     variant="outline"
                     size="sm"
+                    className="bg-transparent border-border/80 hover:bg-muted/30 font-medium"
                     onClick={() => window.open(project.githubUrl, "_blank", "noopener,noreferrer")}
                   >
-                    <Github className="mr-2 h-4 w-4" />
+                    <Github className="mr-2 h-4 w-4 opacity-70" />
                     Code
                   </Button>
-                  <Button size="sm" onClick={() => window.open(project.demoUrl, "_blank", "noopener,noreferrer")}>
+                  <Button
+                    size="sm"
+                    className="shadow-[0_0_15px_rgba(var(--primary),0.15)] hover:shadow-[0_0_20px_rgba(var(--primary),0.3)] transition-shadow font-medium"
+                    onClick={() => window.open(project.demoUrl, "_blank", "noopener,noreferrer")}
+                  >
                     <ExternalLink className="mr-2 h-4 w-4" />
                     Demo
                   </Button>
