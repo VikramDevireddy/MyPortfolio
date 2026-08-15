@@ -35,19 +35,19 @@ export default function Projects() {
       title: "AI Yoga Assistant",
       description:
         "An AI-powered yoga assistant that tracks pose accuracy, provides real-time feedback, calculates calories burned, and emails progress reports. Winner of 3rd prize at Vedic Vison hackathon.",
-      image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop",
+      image: "https://res.cloudinary.com/l5lghjek/image/upload/v1786761944/Screenshot_2026-08-15_081433_d3j61g.png",
       tags: ["React", "MediaPipe", "OpenCV", "Node.js", "AI/ML"],
-      demoUrl: "https://aiyogatutorold.netlify.app/",
+      demoUrl: "https://aiyoga.netlify.app/",
       githubUrl: "https://github.com/VikramDevireddy/AI_YOGA_TUTOR",
     },
     {
       title: "Multi-Modal Anemia Detection System",
       description:
         "Developed a multi-modal anemia detection pipeline using conjunctiva and nail images, combining U-Net (ResNet34) segmentation, ROI + CLAHE enhancement, and DenseNet121 feature extraction.Applied feature fusion(2048D), SMOTE - based balancing, and XGBoost ensemble classification for multi - class prediction",
-      image: "https://imgs.search.brave.com/8uy7CwLwgksSwDmj3bCLNUWodLTAvfqcm0u_sJe4JVo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5hbGxhYm91dHZp/c2lvbi5jb20vY21z/L2NhYXMvdjEvbWVk/aWEvNDIyNDU4L2Rh/dGEvcGljdHVyZS9j/N2Q5N2FiNWUxNzc1/YTA3OTZjNzAwYzQ1/NjZlMjA3NS5wbmc",
+      image: "https://res.cloudinary.com/l5lghjek/image/upload/v1786762122/Screenshot_2026-08-15_081827_jiplov.png",
       tags: ["Python", "OpenCV", "Machine Learning", "Healthcare AI"],
       demoUrl: "https://colab.research.google.com/drive/1PGzWhTTcm0tE_RDsri0kEloqM9zQmG0L?usp=sharing",
-      githubUrl: "https://colab.research.google.com/drive/1PGzWhTTcm0tE_RDsri0kEloqM9zQmG0L?usp=sharing",
+      githubUrl: "https://drive.google.com/drive/folders/1jdRKa6pcyY3hLGEAwS70SmGn74TEU_KD?usp=sharing",
     },
     {
       title: "Space Object Detection using MST Radar Data",
@@ -55,8 +55,8 @@ export default function Projects() {
         "A system to detect and track space objects like satellites and the Moon using raw MST radar data, applying signal processing and AI-based clustering techniques.",
       image: "https://imgs.search.brave.com/feAanRMdGcvbUYJuMszb2WJioao2Hwx13BXGpLEXMew/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YTIuc3BhY2VyZWYu/Y29tL25ld3MvMjAx/Ni9zdG90dzEuanBn",
       tags: ["Python", "Signal Processing", "DBSCAN", "1D CNN"],
-      demoUrl: "#",
-      githubUrl: "https://colab.research.google.com/drive/1XIRC1B9bPc9ogj2NCO8BuR1AK3fOynEY",
+      demoUrl: "https://docs.google.com/presentation/d/1RYP4Z29Oy-56m0jTE7OympJJJHDyj4c4/edit?usp=sharing&ouid=111206879554699109094&rtpof=true&sd=true",
+      githubUrl: "https://drive.google.com/drive/folders/1cR_HTnAx8O-nqmrwokDnaPN9WoItGRKf?usp=sharing",
     },
     {
       title: "SRKR CSE Official Department Website",
@@ -65,7 +65,7 @@ export default function Projects() {
       image: "https://imgs.search.brave.com/1QsdVeROUXNON5pHbSA1wJxpFMPqoMif7m7IFDlMBEg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuY29sbGVnZWR1/bmlhLmNvbS9wdWJs/aWMvaW1hZ2UvdW5u/YW1lZF8yMDI1XzA0/XzI1VDE3MTYwMF85/MDFfNjRlMTc1ZDVl/MTQyODU5NTFiY2Vh/ZmFiZDI1M2YxM2Qu/cG5n",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma"],
       demoUrl: "https://www.srkrcse.com/Team/team.html",
-      githubUrl: "#",
+      githubUrl: "https://www.srkrcse.com",
     },
     {
       title: "Eureka - Collaboration Platform",
