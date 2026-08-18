@@ -6,7 +6,6 @@ import Projects from "./components/projects"
 import Experience from "./components/experience"
 import Contact from "./components/contact"
 import Footer from "./components/footer"
-import CustomCursor from "./components/custom-cursor"
 import Education from "./components/education"
 import "./App.css"
 // import Tilt from "react-parallax-tilt"
@@ -18,7 +17,6 @@ function App() {
     <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
       <div className="min-h-screen bg-background">
 
-        <CustomCursor />
         <Hero />
         <BackToTopButton />
         <About />

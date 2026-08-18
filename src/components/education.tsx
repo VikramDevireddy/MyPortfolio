@@ -138,7 +138,7 @@ export default function Education() {
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 text-primary uppercase text-xs font-bold tracking-widest rounded-full mb-4">
             Education
           </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-foreground mb-2 md:mb-4">The Journey So Far</h2>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-foreground mb-2 md:mb-4">Academic Record</h2>
           <p className="text-sm md:text-base text-muted-foreground max-w-2xl">From my first engineering entrance exam to qualifying GATE 2026.</p>
         </div>
 

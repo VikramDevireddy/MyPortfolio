@@ -43,23 +43,42 @@ export default function Skills() {
     },
   }
 
-  const skills = [
-    { name: "HTML", icon: <Html5 className="h-10 w-10" />, level: 90 },
-    { name: "CSS", icon: <Css3 className="h-10 w-10" />, level: 85 },
-    { name: "JavaScript", icon: <Javascript className="h-10 w-10" />, level: 90 },
-    { name: "React", icon: <ReactLogo className="h-10 w-10" />, level: 90 },
-    { name: "Tailwind CSS", icon: <Tailwind className="h-10 w-10" />, level: 90 },
-    { name: "Node.js", icon: <Nodejs className="h-10 w-10" />, level: 75 },
-    { name: "Git", icon: <Git className="h-10 w-10" />, level: 80 },
-    { name: "GitHub", icon: <Github className="h-10 w-10" />, level: 85 },
-        { name: "Java", icon: <Java className="h-10 w-10" />, level: 85 },
-    { name: "Python", icon: <Python className="h-10 w-10" />, level: 85 },
-    { name: "Numpy", icon: <Numpy className="h-10 w-10" />, level: 85 },
-    { name: "Pandas", icon: <Pandas className="h-10 w-10" />, level: 85 },
-    { name: "MongoDB", icon: <MongoDB className="h-10 w-10" />, level: 85 },
-    { name: "Mysql", icon: <MySQL className="h-10 w-10" />, level: 85 },
-    { name: "MachineLearning", icon: <MachineLearning className="h-10 w-10" />, level: 85 },
-
+  const skillGroups = [
+    {
+      label: "AI / ML",
+      items: [
+        { name: "Machine Learning", icon: <MachineLearning className="h-6 w-6" /> },
+        { name: "Python", icon: <Python className="h-6 w-6" /> },
+        { name: "NumPy", icon: <Numpy className="h-6 w-6" /> },
+        { name: "Pandas", icon: <Pandas className="h-6 w-6" /> },
+      ],
+    },
+    {
+      label: "Frontend",
+      items: [
+        { name: "React", icon: <ReactLogo className="h-6 w-6" /> },
+        { name: "JavaScript", icon: <Javascript className="h-6 w-6" /> },
+        { name: "Tailwind CSS", icon: <Tailwind className="h-6 w-6" /> },
+        { name: "HTML", icon: <Html5 className="h-6 w-6" /> },
+        { name: "CSS", icon: <Css3 className="h-6 w-6" /> },
+      ],
+    },
+    {
+      label: "Backend / Data",
+      items: [
+        { name: "Node.js", icon: <Nodejs className="h-6 w-6" /> },
+        { name: "Java", icon: <Java className="h-6 w-6" /> },
+        { name: "MongoDB", icon: <MongoDB className="h-6 w-6" /> },
+        { name: "MySQL", icon: <MySQL className="h-6 w-6" /> },
+      ],
+    },
+    {
+      label: "Tooling",
+      items: [
+        { name: "Git", icon: <Git className="h-6 w-6" /> },
+        { name: "GitHub", icon: <Github className="h-6 w-6" /> },
+      ],
+    },
   ]
 
   return (
@@ -72,7 +91,7 @@ export default function Skills() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.5 }}
           >
-            I'm Good At
+            Tools I Reach For
           </motion.h2>
           <motion.p
             className="text-lg text-muted-foreground max-w-2xl mx-auto"
@@ -80,7 +99,7 @@ export default function Skills() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            A collection of technologies I've worked with and mastered over the years
+            Grouped by what I actually use them for, not a percentage I made up.
           </motion.p>
         </div>
 
@@ -89,33 +108,19 @@ export default function Skills() {
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8"
+          className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 max-w-5xl mx-auto"
         >
-          {skills.map((skill, index) => (
-            <motion.div
-              key={skill.name}
-              variants={itemVariants}
-              whileHover={{ y: -5, transition: { duration: 0.2 } }}
-              className="flex flex-col items-center"
-            >
-              <div className="relative group">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-primary to-primary/50 rounded-full blur opacity-30 group-hover:opacity-100 transition duration-500" />
-                <div className="relative flex items-center justify-center h-20 w-20 rounded-full bg-background border border-border p-4">
-                  {skill.icon}
-                </div>
-
-                <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="bg-background border border-border rounded-full h-1 w-16 mx-auto overflow-hidden">
-                    <motion.div
-                      className="h-full bg-primary"
-                      initial={{ width: 0 }}
-                      animate={isInView ? { width: `${skill.level}%` } : { width: 0 }}
-                      transition={{ duration: 1, delay: 0.5 + index * 0.1 }}
-                    />
+          {skillGroups.map((group) => (
+            <motion.div key={group.label} variants={itemVariants}>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-5">{group.label}</h3>
+              <div className="space-y-4">
+                {group.items.map((skill) => (
+                  <div key={skill.name} className="flex items-center gap-3">
+                    <div className="flex items-center justify-center shrink-0">{skill.icon}</div>
+                    <span className="text-sm font-medium text-foreground/90">{skill.name}</span>
                   </div>
-                </div>
+                ))}
               </div>
-              <span className="mt-4 font-medium">{skill.name}</span>
             </motion.div>
           ))}
         </motion.div>

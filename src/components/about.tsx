@@ -3,7 +3,6 @@
 import { useRef } from "react"
 import { motion, useInView } from "framer-motion"
 import { Button } from "./ui/button"
-import { ArrowRight } from "lucide-react"
 import profilepic from "../assets/profilepic.jpg"
 
 export default function About() {
@@ -47,7 +46,6 @@ export default function About() {
           className="grid md:grid-cols-2 gap-12 items-center"
         >
           <motion.div variants={itemVariants} className="relative">
-            <div className="absolute -inset-4 rounded-xl bg-gradient-to-r from-primary/20 to-primary/0 blur-xl opacity-70" />
             <div className="relative aspect-square overflow-hidden rounded-xl border border-border">
               <img
                 src={profilepic}
@@ -59,50 +57,27 @@ export default function About() {
 
           <div>
             <motion.div variants={itemVariants}>
-              <h2 className="text-3xl md:text-4xl font-bold mb-2 tracking-tighter">Who Am I ?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold mb-2 tracking-tighter">About</h2>
               <div className="h-1 w-20 bg-primary mb-6" />
             </motion.div>
 
             <motion.p variants={itemVariants} className="text-lg text-muted-foreground mb-4">
-              Hi, I'm Vikram a Full-Stack Developer & AI Enthusiast who loves turning ideas into clean, modern, and intelligent applications.
+              I'm Vikram — a full-stack developer who ended up specializing in applied ML, mostly because the
+              interesting problems kept turning out to be computer vision or signal processing problems in disguise.
             </motion.p>
 
             <motion.p variants={itemVariants} className="text-lg text-muted-foreground mb-4">
-              I've worked across web development, AI/ML, and computer vision, building projects ranging from real-time collaboration platforms to AI-powered applications. My AI Yoga Assistant won 3rd prize at a hackathon, and my work at NARL gave me hands-on exposure to ML and radar data.
-
-              I'm also working as a Freelance Developer & Technical Trainer with WOW Light Signal, building digital experiences and helping students learn through hands-on AI workshops and projects.
-
-              I enjoy learning by building — experimenting with ideas, solving real problems, and continuously getting better at what I do</motion.p>
-
-            {/* <motion.div variants={itemVariants}>
-  <h3 className="text-xl font-semibold mb-3">Highlights:</h3>
-  <ul className="space-y-2 mb-6">
-    <li className="flex items-start">
-      <ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 flex-shrink-0" />
-      <span>AI Yoga Assistant — real-time feedback & calorie tracking (3rd prize, hackathon).</span>
-    </li>
-    <li className="flex items-start">
-      <ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 flex-shrink-0" />
-      <span>Eureka — live collaboration platform with OTP auth & real-time chat.</span>
-    </li>
-    <li className="flex items-start">
-      <ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 flex-shrink-0" />
-      <span>Contributed to my CSE department website’s scalable design & UI.</span>
-    </li>
-    <li className="flex items-start">
-      <ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 flex-shrink-0" />
-      <span>Currently building an AI system to detect & remove harmful private content.</span>
-    </li>
-  </ul>
-</motion.div> */}
+              I built a real-time yoga-pose recognition system that placed 3rd at the VedicVision hackathon, spent a
+              research stint at NARL processing MST radar I/Q data for space-object detection, and I'm currently
+              freelancing as a developer and technical trainer with WOW Light Signal — building products and running
+              hands-on AI workshops for students.
+            </motion.p>
 
             <motion.div variants={itemVariants} className="mb-6">
               <p className="text-lg text-muted-foreground">
-                When I’m not coding, you’ll find me reading self-help & finance books, snapping pics, hitting the outdoors for treks, and dancing my heart out at culturals!
+                Outside of that: self-help and finance books, photography, trekking, and dancing at culturals.
               </p>
-
             </motion.div>
-
 
             <motion.div variants={itemVariants}>
               <Button onClick={scrollToContact}>Get In Touch</Button>

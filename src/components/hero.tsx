@@ -111,7 +111,7 @@ export default function Hero() {
             className="px-4 py-1.5 mb-8 md:mb-10 border border-border/40 bg-background/50 backdrop-blur rounded-full text-foreground/80 text-xs font-semibold uppercase tracking-widest inline-flex items-center gap-2"
           >
             <div className="w-1.5 h-1.5 bg-primary rounded-full animate-pulse opacity-80" />
-            Available for new opportunities
+            Open to new opportunities
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}>
@@ -128,7 +128,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Full-Stack Developer & AI Builder
+            Applied ML & Full-Stack Engineer
           </motion.h2>
 
           <motion.p
@@ -137,7 +137,8 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            I harness modern engineering and creativity to build exceptional digital experiences that make an impact.
+            I build systems that turn raw signal into decisions — real-time pose estimation, medical image
+            classification, and radar-based object tracking, shipped as working products, not notebooks.
           </motion.p>
 
           <motion.div

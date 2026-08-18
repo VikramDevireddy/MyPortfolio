@@ -92,7 +92,7 @@ export default function Experience() {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 text-primary uppercase text-[10px] md:text-xs font-bold tracking-widest rounded-full mb-4"
           >
-            My Path
+            Experience
           </motion.div>
 
           <motion.h2
@@ -102,7 +102,7 @@ export default function Experience() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-foreground mb-2 md:mb-4"
           >
-            The Road So Far
+            Where I've Worked
           </motion.h2>
 
           <motion.p
@@ -112,7 +112,7 @@ export default function Experience() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-sm md:text-base text-muted-foreground max-w-2xl"
           >
-            From frontend development to AI and building with people.
+            Frontend internships, an ML research stint, and freelance work — in that order.
           </motion.p>
         </div>
 
